@@ -1,0 +1,16 @@
+GETTING BALROG FILES FROM: /project2/chihway/dhayaa/DECADE/Balrog_dwarves//v04_RealisticDwarves_rerun
+I HAVE FOUND 33 FILES
+[Parallel(n_jobs=1)]: Done   1 tasks      | elapsed:    1.5s
+[Parallel(n_jobs=1)]: Done   4 tasks      | elapsed:   12.8s
+[Parallel(n_jobs=1)]: Done   7 tasks      | elapsed:   27.6s
+[Parallel(n_jobs=1)]: Done  12 tasks      | elapsed:   40.9s
+[Parallel(n_jobs=1)]: Done  17 tasks      | elapsed:  1.0min
+[Parallel(n_jobs=1)]: Done  24 tasks      | elapsed:  1.4min
+NO INJECTIONS IN TILE DES0953-3457
+[Parallel(n_jobs=1)]: Done  31 tasks      | elapsed:  1.6min
+Making HDF5:   0%|          | 0/239 [00:00<?, ?it/s]Making HDF5:  27%|██▋       | 64/239 [00:00<00:00, 639.47it/s]Making HDF5: 100%|██████████| 239/239 [00:00<00:00, 1314.21it/s]
+FINISHED ADDING SUPPLEMENTARY DATA: FLAG_FOREGROUND
+FINISHED ADDING SUPPLEMENTARY DATA: TILENAME
+FINISHED ADDING SUPPLEMENTARY DATA: EXTINCTION fSFD98
+FINISHED ADDING SUPPLEMENTARY DATA: EXTINCTION fPlanck13
+FINISHED MAKING CATALOG
